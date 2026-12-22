@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-113525-A005-ZhanLongestPathAndLongestCycleCommonVertices",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3996938f3a59f8a642b96e07cd6160ea42340e6a17ccecd878bed8e172996b80",
+      "source": {
+        "revision": "4d05a9d0aa651bd74c6e84866e5633ace9da6205",
+        "path": "README.md",
+        "sha256": "93edfa13e3cf1b8ceb363c7fcba9bb711b7597b538ae3fb65103e05f7d6747f3",
+        "authors": [
+          "Xingzhi Zhan"
+        ],
+        "locator": "Section 1, Conjecture 1, page 1",
+        "prior_credit": "Xingzhi Zhan posed the conjecture as Conjecture 1 of arXiv preprint 2612.14683, version 1, and proved it for connectivity from two to seven in Theorem 1. It is modeled on Smith’s conjecture for two longest cycles and Hippchen’s conjecture for two longest paths."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k\\ge 2$, every longest path and every longest cycle in a finite simple $k$-connected graph have at least $k$ common vertices.",
+          "title": "Common vertices of a longest path and a longest cycle in a highly connected graph",
+          "value": "The conjecture completes the picture formed by Smith’s and Hippchen’s conjectures by comparing a longest path with a longest cycle."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 2$，有限简单 $k$ 连通图中的每条最长路与每条最长圈至少有 $k$ 个公共顶点。",
+          "title": "高连通图中最长路与最长圈的公共顶点",
+          "value": "该猜想比较一条最长路与一条最长圈，补全了史密斯猜想和希普兴猜想构成的整体图景。"
+        }
+      }
+    }
+  }
 }
