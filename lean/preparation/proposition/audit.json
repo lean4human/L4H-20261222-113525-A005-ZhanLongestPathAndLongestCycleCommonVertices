@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At two the triangle has three vertices on both a longest path and a longest cycle.",
+      "clause": "connectivity",
+      "conclusion": "The two objects have at least k distinct vertices in common.",
+      "definitions": "Paths have distinct vertices and cycle supports are counted without duplicating the base point.",
+      "dependencies": "Walk supports are converted to sets before taking their intersection.",
+      "hypotheses": "The graph has more than k vertices and remains connected after each deletion of fewer than k vertices.",
+      "nonvacuity": "Complete graphs on k plus one vertices supply both extremal objects.",
+      "quantifiers": "All finite simple graphs and every integer k at least two are included.",
+      "scope_and_credit": "The mixed conjecture on page one of the assigned edition applies to one object of each kind.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At two the triangle has three vertices on both a longest path and a longest cycle.",
+      "clause": "source-claim",
+      "conclusion": "The two objects have at least k distinct vertices in common.",
+      "definitions": "Paths have distinct vertices and cycle supports are counted without duplicating the base point.",
+      "dependencies": "Walk supports are converted to sets before taking their intersection.",
+      "hypotheses": "The graph has more than k vertices and remains connected after each deletion of fewer than k vertices.",
+      "nonvacuity": "Complete graphs on k plus one vertices supply both extremal objects.",
+      "quantifiers": "All finite simple graphs and every integer k at least two are included.",
+      "scope_and_credit": "The mixed conjecture on page one of the assigned edition applies to one object of each kind.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6ac430a4298999a310efb063107f8c00aa6ba5df8a1aaf69ededee01af35021e",
+  "repository": "lean4human/L4H-20261222-113525-A005-ZhanLongestPathAndLongestCycleCommonVertices",
+  "reviewer_operation": "site-review--oTU8o78_kE2KE1rWT2NoMHJeDjPNw0WNdcSoH7R6RA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All finite simple graphs and every integer k at least two are included. Paths have distinct vertices and cycle supports are counted without duplicating the base point. The graph has more than k vertices and remains connected after each deletion of fewer than k vertices. The two objects have at least k distinct vertices in common.",
+  "source_digest": "93edfa13e3cf1b8ceb363c7fcba9bb711b7597b538ae3fb65103e05f7d6747f3",
+  "target_id": "proposition"
+}
