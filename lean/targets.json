@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "3996938f3a59f8a642b96e07cd6160ea42340e6a17ccecd878bed8e172996b80",
-      "source": {
-        "revision": "4d05a9d0aa651bd74c6e84866e5633ace9da6205",
-        "path": "README.md",
-        "sha256": "93edfa13e3cf1b8ceb363c7fcba9bb711b7597b538ae3fb65103e05f7d6747f3",
-        "authors": [
-          "Xingzhi Zhan"
-        ],
-        "locator": "Section 1, Conjecture 1, page 1",
-        "prior_credit": "Xingzhi Zhan posed the conjecture as Conjecture 1 of arXiv preprint 2612.14683, version 1, and proved it for connectivity from two to seven in Theorem 1. It is modeled on Smith’s conjecture for two longest cycles and Hippchen’s conjecture for two longest paths."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $k\\ge 2$, every longest path and every longest cycle in a finite simple $k$-connected graph have at least $k$ common vertices.",
@@ -35,7 +23,43 @@
           "title": "高连通图中最长路与最长圈的公共顶点",
           "value": "该猜想比较一条最长路与一条最长圈，补全了史密斯猜想和希普兴猜想构成的整体图景。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For connectivity two the claim asks for two common vertices. A longest path may have arbitrary endpoints and a longest cycle may start anywhere. The sharpness examples of Section 3 attain exactly $k$ common vertices.",
+        "correspondence": {
+          "conclusion": "For every integer $k\\ge 2$, every longest path and every longest cycle in a finite simple $k$-connected graph have at least $k$ common vertices.",
+          "correspondence": "A detour is a longest path and a cummerbund is a longest cycle, as defined in the introduction. The source considers finite simple graphs. Each object is maximal among all paths or all cycles of the graph. The count is the size of the intersection of their vertex sets.",
+          "definitions": "ZhanLongest.IsKConnected requires more than k vertices and connectivity of the subgraph induced on the complement of every vertex set of size below k. ZhanLongest.IsDetour is a path walk whose length bounds the length of every path walk of the graph, and ZhanLongest.IsCummerbund is a cycle walk whose length bounds the length of every cycle walk. Common vertices are the intersection of the two support finsets.",
+          "hypotheses": "The graph is any finite simple graph on a type with decidable equality, and the connectivity parameter is at least two.",
+          "reviewer": "site-review--oTU8o78_kE2KE1rWT2NoMHJeDjPNw0WNdcSoH7R6RA",
+          "scope": "The full conjecture for all connectivities at least two. Theorem 1, the announced cases and the sharpness examples are separate points.",
+          "source_statement": "Conjecture 1. Let $k \\ge 2$ be an integer. A detour and a cummerbund in a $k$-connected graph always have at least $k$ common vertices."
+        },
+        "dependencies": "Uses Mathlib simple graphs, walks, paths, cycles, induced subgraphs and connectivity. Vertex connectivity is defined locally.",
+        "domains": "Graphs are finite and simple. A graph is $k$-connected when it has more than $k$ vertices and deleting any set of fewer than $k$ vertices leaves a connected graph. A detour is a path whose length is maximum among all paths of the graph, and a cummerbund is a cycle whose length is maximum among all cycles of the graph. Common vertices are counted once each.",
+        "evidence": {
+          "audit_sha256": "ffbf70250d674edfda60b139436f9cca52568ae53fd3a54fe305aa4882c31cd7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6ac430a4298999a310efb063107f8c00aa6ba5df8a1aaf69ededee01af35021e"
+        },
+        "nonvacuity": "The complete graph on $k+1$ vertices is $k$-connected and has a Hamiltonian path and a Hamiltonian cycle. Every finite $k$-connected graph with $k\\ge 2$ has a longest path and a longest cycle.",
+        "preparer": "site-publication-4d05a9d0aa651bd74c6e84866e5633ace9da6205",
+        "reviewer": "site-review--oTU8o78_kE2KE1rWT2NoMHJeDjPNw0WNdcSoH7R6RA",
+        "source_sha256": "93edfa13e3cf1b8ceb363c7fcba9bb711b7597b538ae3fb65103e05f7d6747f3",
+        "target_digest": "3996938f3a59f8a642b96e07cd6160ea42340e6a17ccecd878bed8e172996b80"
+      },
+      "source": {
+        "authors": [
+          "Xingzhi Zhan"
+        ],
+        "locator": "Section 1, Conjecture 1, page 1",
+        "path": "README.md",
+        "prior_credit": "Xingzhi Zhan posed the conjecture as Conjecture 1 of arXiv preprint 2612.14683, version 1, and proved it for connectivity from two to seven in Theorem 1. It is modeled on Smith’s conjecture for two longest cycles and Hippchen’s conjecture for two longest paths.",
+        "revision": "4d05a9d0aa651bd74c6e84866e5633ace9da6205",
+        "sha256": "93edfa13e3cf1b8ceb363c7fcba9bb711b7597b538ae3fb65103e05f7d6747f3"
+      },
+      "state": "ready",
+      "target_digest": "3996938f3a59f8a642b96e07cd6160ea42340e6a17ccecd878bed8e172996b80"
     }
   }
 }
